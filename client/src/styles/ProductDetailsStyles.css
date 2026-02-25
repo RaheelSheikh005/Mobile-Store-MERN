@@ -1,0 +1,117 @@
+.product-details {
+  margin-top: 100px !important;
+}
+
+.product-details-info {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+}
+
+.product-details-info h6 {
+  margin-bottom: 20px !important;
+}
+
+.similar-products .card {
+  background-color: rgba(128, 128, 128, 0.097);
+  width: 18rem;
+}
+/* ===== PRODUCT IMAGE FIXES - ONE SOLUTION FOR ALL CARDS ===== */
+
+/* Main product image container */
+.product-image-main {
+  width: 100%;
+  height: 500px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-image-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Shows full image without cropping */
+  transition: transform 0.3s ease;
+}
+
+.product-image-main img:hover {
+  transform: scale(1.02); /* Subtle zoom on hover */
+}
+
+/* Related product cards */
+.product-card {
+  width: 18rem;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Image container for cards */
+.product-image-card {
+  width: 100%;
+  height: 220px; /* Fixed height for consistency */
+  background-color: #f8f9fa;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #eee;
+}
+
+.product-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cover works better for cards */
+  transition: transform 0.5s ease;
+}
+
+.product-image-card img:hover {
+  transform: scale(1.08); /* Zoom effect on hover */
+}
+
+/* Card body styling */
+.product-card .card-body {
+  padding: 1rem;
+}
+
+.product-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.product-card .card-price {
+  color: #e44d26;
+  font-weight: bold;
+}
+
+.product-card .card-text {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* Button styling */
+.product-card .btn-info {
+  background-color: #17a2b8;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.product-card .btn-info:hover {
+  background-color: #138496;
+}
